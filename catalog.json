@@ -13,7 +13,7 @@
   "instagram": "",
   "banner": ""
  },
- "updated": "2026-11-30T01:49:21.046Z",
+ "updated": "2026-11-30T01:55:19.296Z",
  "items": [
   {
    "id": "okvqau8e1a13d86fb17",
@@ -59,22 +59,6 @@
    "size": "40-3/4 x 40-13/16 in",
    "desc": "Brand new Andersen 400 Series double casement window, never installed.\nSize: 40-3/4\" x 40-13/16\" (W x H, unit dimension). Model # CN235 LR.\nWhite exterior, wood core with low-maintenance vinyl-clad exterior, Low-E glass, natural pine interior (ready to paint or stain), Stone hardware.",
    "qty": 5,
-   "url": "",
-   "added": "2026-09-21",
-   "photos": []
-  },
-  {
-   "id": "zx6etztl1a13d86fb18",
-   "name": "Andersen 400 Series White Double-Hung Window 33-5/8\" x 40-7/8\"",
-   "price": 274,
-   "category": "Windows",
-   "condition": "New",
-   "brand": "Andersen",
-   "model": "TW2832 · HD #100057909",
-   "retail": 457,
-   "size": "33-5/8 x 40-7/8 in",
-   "desc": "Brand new Andersen 400 Series double-hung window, never installed.\nSize: 33-5/8\" x 40-7/8\" (W x H, unit dimension). Model # TW2832.\nWhite exterior, wood core with low-maintenance vinyl-clad exterior, Low-E glass, natural pine interior (ready to paint or stain), Stone hardware.",
-   "qty": 3,
    "url": "",
    "added": "2026-09-21",
    "photos": []
@@ -202,7 +186,7 @@
    "retail": 570,
    "size": "29-1/2 x 59-1/2 in",
    "desc": "Brand new Andersen 100 Series single-hung window, never installed.\nSize: 29-1/2\" x 59-1/2\" (W x H, unit dimension). Model # 9188703.\nBlack exterior, Fibrex composite, SmartSun Low-E glass, black interior, black hardware.",
-   "qty": 5,
+   "qty": 1,
    "url": "",
    "added": "2026-09-21",
    "photos": []
@@ -446,25 +430,6 @@
    ]
   },
   {
-   "id": "t6txknw11a1427a26a3",
-   "name": "15 Amp Corded 12 in. Dual Bevel Miter Saw with LED Cutline Indicator",
-   "price": 159,
-   "category": "Tools",
-   "condition": "New",
-   "brand": "",
-   "model": "HD #306939223",
-   "retail": 279,
-   "size": "",
-   "desc": "15 Amp corded 12 in. dual bevel sliding miter saw with LED cutline. Brand new in box.",
-   "qty": 2,
-   "url": "",
-   "added": "2026-07-30",
-   "photos": [
-    "img/tfql7e7nmvblfnxb.jpg",
-    "img/x1z52mwwmvblfnz5.jpg"
-   ]
-  },
-  {
    "id": "c07c7r0d1a1427a26a3",
    "name": "White Sand Hickory 12 MIL x 7 in. W x 48 in. L Click Lock Waterproof Luxury Vinyl Plank Flooring (19 sq. ft./case)",
    "price": 35,
@@ -563,6 +528,18 @@
   }
  ],
  "sold": [
+  {
+   "id": "t6txknw11a1427a26a3",
+   "name": "15 Amp Corded 12 in. Dual Bevel Miter Saw with LED Cutline Indicator",
+   "date": "2026-11-29",
+   "photo": "img/tfql7e7nmvblfnxb.jpg"
+  },
+  {
+   "id": "zx6etztl1a13d86fb18",
+   "name": "Andersen 400 Series White Double-Hung Window 33-5/8\" x 40-7/8\"",
+   "date": "2026-11-03",
+   "photo": ""
+  },
   {
    "id": "h39rkrjf1a13d86fb18",
    "name": "Andersen 400 Series White Double-Hung Window 29-5/8\" x 56-7/8\"",
