@@ -13,7 +13,7 @@
   "instagram": "",
   "banner": ""
  },
- "updated": "2026-12-02T23:49:48.696Z",
+ "updated": "2026-12-02T23:52:15.411Z",
  "items": [
   {
    "id": "okvqau8e1a13d86fb17",
@@ -525,6 +525,38 @@
     "img/3kma2dk0mvbsfnqn.jpg",
     "img/fjutvf0hmvbsfns1.jpg"
    ]
+  },
+  {
+   "id": "lp-stoney-point-oak-1014175567",
+   "name": "Lifeproof Stoney Point Oak 22 MIL x 9 in. W x 48 in. L Click Lock Waterproof Vinyl Plank Flooring (21.59 sq. ft./case)",
+   "price": 40,
+   "category": "Flooring",
+   "condition": "New",
+   "brand": "Lifeproof",
+   "model": "1557 · HD SKU 1014175567",
+   "retail": 0,
+   "size": "9 x 48 in",
+   "desc": "Brand new Lifeproof High Traffic rigid core vinyl plank, cases never opened.\nColor: Stoney Point Oak. 22 mil wear layer, 6.5 mm thick.\nPlank 9 in. x 48 in. 7 planks per case, 21.59 sq. ft. per case.\n100% waterproof, scratch resistant, antimicrobial, pre-attached underlayment, click-lock install. No acclimation needed.\nSold by the case.",
+   "qty": 40,
+   "url": "",
+   "added": "2026-12-02",
+   "photos": []
+  },
+  {
+   "id": "lp-montrouge-oak-1014175342",
+   "name": "Lifeproof Montrouge Oak 22 MIL x 9.06 in. W x 48.03 in. L Click Lock Waterproof Vinyl Plank Flooring (21.15 sq. ft./case)",
+   "price": 40,
+   "category": "Flooring",
+   "condition": "New",
+   "brand": "Lifeproof",
+   "model": "HD SKU 1014175342",
+   "retail": 0,
+   "size": "9.06 x 48.03 in",
+   "desc": "Brand new Lifeproof High Traffic rigid core vinyl plank, cases never opened.\nColor: Montrouge Oak, a grey-tone oak. 22 mil wear layer, 6.5 mm thick.\nPlank 9.06 in. x 48.03 in. 7 planks per case, 21.15 sq. ft. per case.\nClick-lock install.\nSold by the case.",
+   "qty": 40,
+   "url": "",
+   "added": "2026-12-02",
+   "photos": []
   }
  ],
  "sold": [
