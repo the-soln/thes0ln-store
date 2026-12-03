@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Soln · Contractor-grade surplus</title>
-<meta name="description" content="Brand-new windows, doors, flooring and tools, discounted well below retail. Pickup in Philadelphia, PA.">
-<meta property="og:title" content="The Soln · Contractor-grade surplus">
-<meta property="og:description" content="Brand-new windows, doors, flooring and tools, discounted well below retail. Pickup in Philadelphia, PA.">
+<title>The Soln | New windows, doors, vinyl plank flooring and tools | Philadelphia</title>
+<meta name="description" content="Brand-new windows, doors, luxury vinyl plank flooring and tools, discounted well below retail. Cash pickup in Philadelphia, PA by appointment.">
+<meta property="og:title" content="The Soln | New windows, doors, vinyl plank flooring and tools | Philadelphia">
+<meta property="og:description" content="Brand-new windows, doors, luxury vinyl plank flooring and tools, discounted well below retail. Cash pickup in Philadelphia, PA by appointment.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
@@ -284,6 +284,7 @@
 <footer id="contact"><div class="wrap">
   <div class="brand"><span class="name">The <b>Soln</b></span></div>
   <div id="footContact"></div>
+  <div class="legal"><!--seo:catlinks--></div>
   <div class="legal"><a href="#" data-legal="terms">Terms of sale</a> · <a href="#" data-legal="privacy">Privacy</a> · <span id="foot"></span></div>
 </div></footer>
 <div class="modal" id="legalModal"><div class="dialog" style="max-width:640px">
@@ -496,7 +497,11 @@
     d.querySelectorAll('.carousel img[data-full]').forEach(img => img.onclick = () => { $('#lightImg').src = img.dataset.full; $('#lightbox').classList.add('open'); });
     d.querySelector('[data-crumb]').onclick = e => { e.preventDefault(); location.hash = ''; setTimeout(() => { setCat(i.category || ''); $('#shop').scrollIntoView(); }, 50); };
   }
-  function route() { const m = location.hash.match(/^#item=(.+)$/); if (m) renderDetail(decodeURIComponent(m[1])); else { $('#detail').classList.remove('open'); $('#listView').hidden = false; document.title = 'The Soln · Contractor-grade surplus'; } }
+  function route() {
+    // #book or #book=ID comes from the item pages built for search engines: open that item with the pickup form ready
+    const b = location.hash.match(/^#book(?:=(.+))?$/);
+    if (b) { const it = b[1] ? items.find(x => x.id === decodeURIComponent(b[1])) : null; if (it) renderDetail(it.id); openAppt(it ? it.name : ''); return; }
+    const m = location.hash.match(/^#item=(.+)$/); if (m) renderDetail(decodeURIComponent(m[1])); else { $('#detail').classList.remove('open'); $('#listView').hidden = false; document.title = 'The Soln | New windows, doors, vinyl plank flooring and tools | Philadelphia'; } }
   window.addEventListener('hashchange', route);
   $('#lightbox').addEventListener('click', () => $('#lightbox').classList.remove('open'));
   $('#brandLink').onclick = e => { e.preventDefault(); location.hash = ''; window.scrollTo({ top: 0, behavior: 'smooth' }); };

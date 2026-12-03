@@ -21,8 +21,16 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      # Build a real page for every item and category, plus the sitemap, from catalog.json.
+      # If that ever fails, deploy the plain store so a publish from the app still goes live.
+      - name: Build search pages
+        run: |
+          python3 build_pages.py || {
+            echo "::warning::Page build failed, deploying the plain store instead"
+            rm -rf _site && mkdir _site && cp -r index.html catalog.json img _site/
+          }
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
